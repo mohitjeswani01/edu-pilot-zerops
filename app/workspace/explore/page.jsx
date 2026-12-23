@@ -12,7 +12,7 @@ function Explore() {
     const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-        getCourseList();
+        getCourseList().catch(error => console.error('Failed to fetch courses:', error));
     }, []);
 
     const getCourseList = async () => {
